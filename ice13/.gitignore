@@ -1,0 +1,4 @@
+.venv/
+__pycache__/
+# the repo root ignores *.csv; the ICE asks for the Wildcat data to be committed
+!data/wildcat/*.csv
