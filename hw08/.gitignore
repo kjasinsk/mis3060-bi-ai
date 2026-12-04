@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+.pytest_cache/
+# the repo root ignores *.csv; the app needs the Wildcat data committed
+!data/wildcat/*.csv
