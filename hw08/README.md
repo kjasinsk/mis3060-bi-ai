@@ -1,6 +1,6 @@
 # HW8: Wildcat Capital Insights (multi-page Streamlit app)
 
-**App URL:** `PASTE-YOUR-STREAMLIT-URL-HERE` (public; opens in an incognito window)
+**App URL:** https://wildcat-capital-insights-kjasinsk.streamlit.app/ (public; opens in an incognito window)
 
 **MIS3060 Business Intelligence with AI · Kaitlyn Jasinski** · extends my Assignment 7 Power BI report and ICE 13
 
